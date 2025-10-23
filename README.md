@@ -24,3 +24,18 @@ Pastikan kamu sudah punya:
 ---
 
 ## 📦 Instalasi
+
+```bash
+npm install
+
+```
+
+```bash
+
+npm start
+
+```
+#atau bisa juga pakai
+
+```bash
+node index.js
