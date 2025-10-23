@@ -25,17 +25,30 @@ Pastikan kamu sudah punya:
 
 ## 📦 Instalasi
 
+## tahap 1
 ```bash
 npm install
 
 ```
 
+## tahap 2
 ```bash
 
 npm start
 
 ```
-#atau bisa juga pakai
 
+## atau bisa juga pakai (only tahap 2)
 ```bash
 node index.js
+
+
+```
+## jika tidak punya panel bisa beli di yopandelreyz, seharga 15ribu
+## paket unlimited ram
+
+## nomor whatsapp
+[yopandelreyz (https://wa.me/6281239977516))
+
+## telegram
+[@yopandelreyz(https://t.me/yopandelreyz))
